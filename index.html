@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbearia Elite</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: white;
+}
+
+header {
+    background: #000;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #d4af37;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1588776814546-ec7e6c98b47c') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.btn {
+    background: #d4af37;
+    padding: 12px 30px;
+    color: black;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 32px;
+    color: #d4af37;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #222;
+}
+
+.price {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #d4af37;
+}
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">Barbearia Elite</div>
+    <nav>
+        <a href="#">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#precos">Preços</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Estilo, Precisão e Atitude</h1>
+        <p>A melhor experiência em cortes masculinos da cidade.</p>
+        <a href="#contato" class="btn">Agendar Horário</a>
+    </div>
+</section>
+
+<section id="servicos">
+    <h2 class="section-title">Nossos Serviços</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Corte Masculino</h3>
+            <p>Cortes modernos e clássicos com acabamento profissional.</p>
+        </div>
+        <div class="card">
+            <h3>Barba Completa</h3>
+            <p>Modelagem e cuidado premium para sua barba.</p>
+        </div>
+        <div class="card">
+            <h3>Corte + Barba</h3>
+            <p>Pacote completo para você sair no estilo.</p>
+        </div>
+    </div>
+</section>
+
+<section id="precos">
+    <h2 class="section-title">Tabela de Preços</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Corte</h3>
+            <div class="price">R$ 35</div>
+        </div>
+        <div class="card">
+            <h3>Barba</h3>
+            <div class="price">R$ 25</div>
+        </div>
+        <div class="card">
+            <h3>Corte + Barba</h3>
+            <div class="price">R$ 55</div>
+        </div>
+    </div>
+</section>
+
+<section id="contato">
+    <h2 class="section-title">Contato</h2>
+    <div style="text-align:center;">
+        <p>📍 Rua Exemplo, 123 - Sua Cidade</p>
+        <p>📞 (11) 99999-9999</p>
+        <p>⏰ Segunda a Sábado - 09h às 20h</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Barbearia Elite - Todos os direitos reservados
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5511999999999" target="_blank">
+    WhatsApp
+</a>
+
+</body>
+</html>
